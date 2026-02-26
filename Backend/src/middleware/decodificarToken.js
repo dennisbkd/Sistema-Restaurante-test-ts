@@ -1,4 +1,4 @@
-import { Token } from '../src/config/token.js'
+import { Token } from '../config/token.js'
 
 export const decodificarToken = (req, res, next) => {
   const token = new Token()

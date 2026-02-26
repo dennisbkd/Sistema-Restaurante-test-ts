@@ -1,6 +1,6 @@
 import { Router } from 'express'
 import { ControladorCategoria } from '../controller/categoria.js'
-import { verificarRol } from '../../middleware/verificarRol.js'
+import { verificarRol } from '../middleware/verificarRol.js'
 
 export const rutaCategoria = ({ categoriaServicio }) => {
   const rutas = Router()

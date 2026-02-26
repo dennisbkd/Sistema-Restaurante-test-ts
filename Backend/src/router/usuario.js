@@ -1,6 +1,6 @@
 import { Router } from 'express'
 import { ControladorUsuario } from '../controller/usuario.js'
-import { verificarRol } from '../../middleware/verificarRol.js'
+import { verificarRol } from '../middleware/verificarRol.js'
 
 export const rutaUsuario = ({ usuarioServicio }) => {
   const rutas = Router()

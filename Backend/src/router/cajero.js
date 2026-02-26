@@ -1,4 +1,4 @@
-import { verificarRol } from '../../middleware/verificarRol.js'
+import { verificarRol } from '../middleware/verificarRol.js'
 import { CajeroControlador } from '../controller/cajero.js'
 import { Router } from 'express'
 

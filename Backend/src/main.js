@@ -11,9 +11,9 @@ import { rutaCategoria } from './router/categoria.js'
 import { rutaProducto } from './router/producto.js'
 import { SocketConfig } from './config/socket.js'
 import { rutaAuth } from './router/auth.js'
-import { decodificarToken } from '../middleware/DecodificarToken.js'
 import { rutaVentasAdmin } from './router/ventasAdmin.js'
 import { rutasCajero } from './router/cajero.js'
+import { decodificarToken } from './middleware/decodificarToken.js'
 
 export const App = ({ usuarioServicio, ventaServicio, stockServicio, categoriaServicio, productoServicio, authServicio, ventasAdminServicio, cajeroServicio }) => {
   const app = express()

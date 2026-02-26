@@ -1,7 +1,7 @@
 import { Router } from 'express'
 import { ProductoControlador } from '../controller/producto.js'
-import { uploadProducto } from '../../middleware/multer.js'
-import { verificarRol } from '../../middleware/verificarRol.js'
+import { uploadProducto } from '../middleware/multer.js'
+import { verificarRol } from '../middleware/verificarRol.js'
 
 export const rutaProducto = ({ productoServicio }) => {
   const ruta = Router()
